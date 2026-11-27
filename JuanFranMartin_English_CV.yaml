@@ -9,16 +9,12 @@ cv:
   phone: "+34 683593896"
   website: https://juanfrilla.github.io/
   social_networks:
-    - network: LinkedIn
-      username: jfmozaga
     - network: GitHub
       username: juanfrilla
-    - network: YouTube
-      username: jfmozaga
   custom_connections:
   sections:
     summary:
-    - Experienced Web Scraping & Backend Engineer specializing in anti-bot bypasses, browser-based reverse engineering, and complex JavaScript deobfuscation (VM-based protections, Babel AST). I augment my development process with advanced, AI-assisted workflows (LLMs, MCPs).
+    - Experienced Web Scraping & Backend Engineer skilled in anti-bot bypasses, browser-based reverse engineering, and complex JavaScript deobfuscation (VM-based protections and Babel AST), minimizing browser usage to ensure scalability, while leveraging advanced AI tools (such as LLMs or MCPs) to accelerate reverse engineering and anti-bot analysis.
     - Driven to step out of my comfort zone and eager for my first international role.
     education:
       - institution: Industrial Organization School (EOI)
@@ -36,7 +32,7 @@ cv:
         highlights:
           - "GPA: 7/10"
           - "Technologies: Java, Matlab, C, Assembly, MySQL"
-          - "Final Project: Atmospheric sound classification system using ML and Direction of Arrival."
+          - "Final Project: Atmospheric sound classification system using Machine Learning and Direction of Arrival."
     experience:
       - company: Vumi.io
         position: Web Scraping Engineer
