@@ -9,8 +9,12 @@ cv:
   phone: "+34 683593896"
   website: https://juanfrilla.github.io/
   social_networks:
+    - network: LinkedIn
+      username: jfmozaga
     - network: GitHub
       username: juanfrilla
+    - network: YouTube
+      username: jfmozaga
   custom_connections:
   sections:
     sumario:
